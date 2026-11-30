@@ -22,6 +22,8 @@ class SlowEmaCross:
     SYMBOL = "CBBTC"
     FAST = 60
     SLOW = 180
+    # READY_BARS = 181: the slow EMA needs 180 bars to warm up, plus one
+    # more bar so the first cross can be evaluated against a previous value.
     READY_BARS = 181
     MIN_CASH = 1_000_000
     SLIPPAGE_BPS = 100
